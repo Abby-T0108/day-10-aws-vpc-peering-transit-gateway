@@ -1,0 +1,48 @@
+AWS Day 10: VPC Peering, Transit Gateway, and Cross-VPC Security
+
+Project Overview
+Welcome to my Day 10 AWS Cloud Deployment Project.
+In this project, I’ve built a secure and scalable multi-VPC architecture with the following key features:
+
+- VPC Peering: Established direct communication between VPC-A and VPC-B.
+- Transit Gateway: Centralized connectivity for VPC-A, VPC-B, and VPC-C.
+- Cross-VPC Security Groups: Configured security rules to ensure secure communication between VPCs.
+- Testing: Validated cross-VPC connectivity with SSH and ICMP ping tests.
+
+This project forms the foundation of scalable cloud networking for enterprise-level architectures.
+
+What You Will Learn
+By the end of this project, you will gain practical experience with the following AWS concepts:
+
+-VPC Peering: A one-to-one connection between two VPCs.
+-Transit Gateway: A scalable, central hub that allows multiple VPCs to communicate.
+-Cross-VPC Communication: Configuring Security Groups for communication between different VPCs.
+-Network Routing and Security: Ensuring secure and effective traffic flow between VPCs.
+
+
+Architecture Overview
+In this project, I’ve created the following network setup:
+
+-VPC-A (CIDR: `10.0.0.0/16`)
+-VPC-B (CIDR: `10.1.0.0/16`)
+-VPC-C (CIDR: `10.2.0.0/16`)
+-VPC Peering Connection: Between VPC-A and VPC-B.
+-Transit Gateway: Connecting VPC-A, VPC-B, and VPC-C.
+Cross-VPC Security Groups: Enabling secure access between all VPCs.
+
+Key Skills Demonstrated
+-VPC Peering: Configured a secure peering connection between two VPCs for direct communication.
+-Transit Gateway Setup: Integrated multiple VPCs through a centralized Transit Gateway.
+-Security Group Configuration: Set up cross-VPC Security Groups to control communication securely.
+-Network Troubleshooting: Ensured VPC communication with SSH and ICMP ping tests.
+
+Screenshots and Demo
+Here’s a glimpse of the setup and test results:
+
+1. VPC Overview: Shows all 3 VPCs: VPC-A, VPC-B, and VPC-C.
+2. VPC Peering Connection: A screenshot of the active peering connection between VPC-A and VPC-B.
+3. Transit Gateway: Shows the Transit Gateway with a status of Available.
+4. Transit Gateway Attachments: Displays the attachment state for all three VPCs.
+5. Route Tables: Demonstrates the cross-VPC routes in the VPC route tables.
+6. Security Groups: Shows the ICMP rules for cross-VPC communication.
+7. Connectivity Test: Successful ping results between instances in different VPCs.
